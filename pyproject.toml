@@ -1,0 +1,16 @@
+[project]
+name = "career-content-factory"
+version = "0.1.0"
+description = "Pipelines and automation API for country-specific occupation content generation."
+requires-python = ">=3.11"
+dependencies = [
+    "SQLAlchemy>=2.0,<3.0",
+    "alembic>=1.14,<2.0",
+    "PyMySQL>=1.1,<2.0",
+]
+
+[project.scripts]
+career-content = "pipelines.career_content_factory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["packages*", "pipelines*"]

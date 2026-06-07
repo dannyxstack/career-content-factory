@@ -1,0 +1,13 @@
+{
+  "name": "career-content-factory",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace @career-content-factory/web run dev",
+    "build:web": "npm --workspace @career-content-factory/web run build"
+  }
+}
+

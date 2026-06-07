@@ -1,0 +1,77 @@
+{
+  "australia": {
+    "electrician": {
+      "occupation": {
+        "slug": "electrician",
+        "name": "Electrician",
+        "also_known_as": ["Electrical worker", "Licensed electrician", "Electrical tradesperson"],
+        "industry": "Construction and building services",
+        "skill_level": "Trade",
+        "work_intensity": "High physical intensity with regular site work, standing, lifting, tool use, and strict safety focus.",
+        "suitable_for": [
+          "People who enjoy hands-on technical work",
+          "People comfortable following safety procedures",
+          "Problem solvers who like diagnosing faults",
+          "People who prefer practical training over purely academic study"
+        ]
+      },
+      "country": {
+        "slug": "australia",
+        "code": "AU",
+        "name": "Australia",
+        "locale": "en-AU",
+        "currency": "AUD"
+      },
+      "research": {
+        "summary": "Electricians in Australia install, test, maintain, and repair electrical wiring, equipment, and systems across residential, commercial, industrial, and infrastructure settings.",
+        "typical_tasks": [
+          "Install wiring, switchboards, circuit breakers, lighting, and electrical control systems.",
+          "Inspect and test electrical systems for faults, safety, and compliance.",
+          "Read technical drawings, plans, and specifications.",
+          "Repair or replace faulty wiring, fixtures, and equipment.",
+          "Follow Australian electrical safety requirements and site safety procedures."
+        ],
+        "entry_pathways": [
+          "Complete an electrical apprenticeship, commonly combining paid work with vocational training.",
+          "Complete relevant VET training such as a Certificate III in Electrotechnology Electrician.",
+          "Apply for state or territory electrical licensing after meeting training and supervised work requirements."
+        ],
+        "licensing_notes": [
+          "Electrical work is licensed in Australia.",
+          "Rules vary by state and territory, so candidates must check the relevant local regulator.",
+          "Additional endorsements may be needed for specialist work such as solar, refrigeration, or high-voltage systems."
+        ],
+        "salary_notes": [
+          "Use AUD for salary figures.",
+          "Apprentice, newly licensed, and experienced electrician earnings can differ significantly.",
+          "Verify current pay data using official labour market sources and recent job ads before publishing exact salary ranges."
+        ],
+        "demand_signals": [
+          "Construction, housing maintenance, renewable energy, infrastructure, and industrial maintenance all create demand.",
+          "Energy transition work, including solar, battery, and EV charging installations, can create additional opportunities.",
+          "Regional demand varies, so content should mention checking local job markets."
+        ],
+        "skills": [
+          "Electrical fault finding",
+          "Safety and compliance awareness",
+          "Reading plans and wiring diagrams",
+          "Manual dexterity",
+          "Customer communication",
+          "Problem solving"
+        ],
+        "sources_to_check": [
+          "Jobs and Skills Australia",
+          "Australian Apprenticeships",
+          "State and territory electrical licensing regulators",
+          "Fair Work Ombudsman",
+          "Training.gov.au"
+        ],
+        "content_caveats": [
+          "Do not imply someone can perform licensed electrical work without the required licence.",
+          "Avoid publishing exact wages until current sources have been checked.",
+          "Mention that licensing and apprenticeship pathways can vary by state or territory."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+country_code,country_name,locale,currency,primary_language,career_terms,source_hint
+AU,Australia,en-AU,AUD,English,"occupation, skilled migration, award rates",Jobs and Skills Australia
+CA,Canada,en-CA,CAD,English,"NOC, provincial licensing, salary",Job Bank Canada
+US,United States,en-US,USD,English,"occupation, BLS, state licensing",Bureau of Labor Statistics
+UK,United Kingdom,en-GB,GBP,English,"job profile, apprenticeship, visa",National Careers Service
+DE,Germany,de-DE,EUR,German,"Beruf, Ausbildung, Anerkennung",Bundesagentur fuer Arbeit
+FR,France,fr-FR,EUR,French,"metier, formation, salaire",France Travail
+
